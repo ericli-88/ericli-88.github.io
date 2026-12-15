@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://ericli-88.github.io/">
   <title>Mingen Li</title>
   <link rel="stylesheet" href="styles.css?v=20261031-education-date">
-  <link rel="stylesheet" href="work-sections.css?v=20261214-robot-navigation">
+  <link rel="stylesheet" href="work-sections.css?v=20261214-robot-navigation-photo">
   <script src="script.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mingen Li","alternateName":"Eric Li","jobTitle":"Research Assistant","url":"https://ericli-88.github.io/","email":"mailto:ericli88@berkeley.edu","sameAs":["https://www.linkedin.com/in/mingen-li/","https://github.com/ericli-88"],"alumniOf":{"@type":"CollegeOrUniversity","name":"University of California, Berkeley"},"affiliation":{"@type":"CollegeOrUniversity","name":"University of California, Los Angeles"},"knowsAbout":["AI agents","Knowledge graphs","Computer vision","Multimodal language models","Trustworthy AI","Causally faithful synthetic data generation"]}</script>
 </head>
@@ -122,14 +122,20 @@
               <span><time datetime="2026-10">Oct</time>–<time datetime="2026-12">Dec 2026</time></span>
             </div>
             <h3 id="robot-navigation-heading">Vision-Based Autonomous Robot Navigation</h3>
-            <p>Fine-tuned a pretrained Vision Navigation Transformer (ViNT) to guide a delivery robot along sidewalks in a 3D Gaussian Splatting simulator. The model predicts five waypoints from recent camera frames and a goal image.</p>
+            <p>Fine-tuned a pretrained Vision Navigation Transformer (ViNT) to navigate a delivery robot autonomously along sidewalks in a 3D Gaussian Splatting simulator. The model predicts five waypoints from recent camera frames and a goal image.</p>
             <ul class="project-highlights">
-              <li>Designed a training loss that emphasizes the final waypoint’s lateral position and heading to improve steering.</li>
-              <li>On a 53-route closed-loop development benchmark, the exported ONNX model completed 11 routes versus 5 for pretrained ViNT. Routes with collisions dropped from 22 to 13.</li>
+              <li>Combined a lateral-error-weighted waypoint regression loss with an auxiliary heading-angle objective for the final waypoint.</li>
+              <li>Ran seven experiments on a 53-route closed-loop development benchmark. Compared with pretrained ViNT, the final ONNX model increased the route completion rate by <strong>120%</strong> (5 to 11 routes) and reduced routes with collisions by <strong>40.9%</strong> (22 to 13 routes).</li>
             </ul>
             <div class="keyword-row" aria-label="Project technologies"><span class="keyword-chip">ViNT</span><span class="keyword-chip">PyTorch</span><span class="keyword-chip">ONNX</span></div>
-            <a class="project-repo-link" href="https://github.com/ericli-88/vision-based-autonomous-robot-navigation" target="_blank" rel="noopener noreferrer">Vision-Based Autonomous Robot Navigation on GitHub ↗</a>
           </div>
+          <figure class="project-media experience-media robot-navigation-media">
+            <button class="media-preview" type="button" data-lightbox-src="assets/robot-navigation-simulator.png" data-lightbox-caption="Two sidewalk scenes in the 3D Gaussian Splatting simulator" aria-label="Enlarge the robot navigation simulation image">
+              <img src="assets/robot-navigation-simulator.png" alt="A red delivery robot on two simulated sidewalks, with inset views from the robot’s camera" width="1606" height="450" loading="lazy" decoding="async">
+              <span class="zoom-hint" aria-hidden="true">View larger</span>
+            </button>
+            <figcaption><span>Two sidewalk scenes in the 3D Gaussian Splatting simulator.</span><span class="experience-links"><a href="https://github.com/ericli-88/vision-based-autonomous-robot-navigation" target="_blank" rel="noopener noreferrer">Vision-Based Autonomous Robot Navigation on GitHub ↗</a></span></figcaption>
+          </figure>
         </article>
         <article class="project-card" aria-labelledby="contract-copilot-heading">
           <div class="project-copy">

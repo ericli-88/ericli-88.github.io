@@ -146,11 +146,9 @@
   font-size: 13px;
 }
 
-#projects .project-repo-link {
-  display: inline-block;
-  margin-top: 14px;
-  border-bottom: 1px solid #b8cce0;
-  font-size: 13px;
+#projects .robot-navigation-media {
+  width: 100%;
+  max-width: none;
 }
 
 #projects .project-highlights li::marker {
