@@ -133,6 +133,26 @@
   color: #91a5bd;
 }
 
+#projects .project-card + .project-card {
+  margin-top: 28px;
+}
+
+#projects .project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  color: var(--work-muted);
+  font-size: 13px;
+}
+
+#projects .project-repo-link {
+  display: inline-block;
+  margin-top: 14px;
+  border-bottom: 1px solid #b8cce0;
+  font-size: 13px;
+}
+
 #projects .project-highlights li::marker {
   color: #608bb1;
 }
