@@ -109,6 +109,17 @@
   line-height: 1.65;
 }
 
+#experience .ucla-research-media {
+  width: min(100%, 860px);
+  max-width: 860px;
+}
+
+#experience .ucla-research-media .zoom-hint {
+  position: static;
+  display: table;
+  margin: 5px 0 0 auto;
+}
+
 :is(#experience, #projects) a {
   color: var(--work-blue);
   text-decoration: none;
